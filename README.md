@@ -13,7 +13,7 @@ Gruvbox dark theme for Telegram on Android, ported from the desktop theme [indev
 Android `.attheme` files store colors as signed 32-bit ARGB integers. To make editing easier, all hex definitions live in `palette.json` and compile via `build.py` (Python 3 standard library only, no extra packages required):
 
 ```bash
-git clone https://github.com/<your-username>/telegram-gruvbox-android.git
+git clone https://github.com/dehumanized-i/telegram-gruvbox-android.git
 cd telegram-gruvbox-android
 # Edit hex values in palette.json, then rebuild:
 python3 build.py
