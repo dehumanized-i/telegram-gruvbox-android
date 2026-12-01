@@ -28,4 +28,4 @@ This regenerates `gruvbox.attheme` in the repository root.
 
 ## License
 
-This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE).
+This project is licensed under the [MIT License](https://github.com/dehumanized-i/telegram-gruvbox-android/blob/main/LICENSE).
