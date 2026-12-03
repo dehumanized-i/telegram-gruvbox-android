@@ -4,6 +4,10 @@ Gruvbox dark theme for Telegram on Android, ported from the desktop theme [indev
 
 ## Installation
 
+Just click on this link: https://t.me/addtheme/eH5MSwrcjO16WrxE
+
+You could also follow the steps below:
+
 1. Download `gruvbox.attheme` from the release page.
 2. Send `gruvbox.attheme` to your **Saved Messages** in Telegram on Android.
 3. Tap the file in Telegram to preview it, then tap **Apply**.
