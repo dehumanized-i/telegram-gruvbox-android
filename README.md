@@ -1,10 +1,10 @@
 # Telegram Gruvbox (Android)
 
-Gruvbox dark theme for Telegram on Android, ported from the desktop theme [indev29/telegram-gruvbox](https://github.com/indev29/telegram-gruvbox).
+Gruvbox dark theme for Telegram on Android.
 
 ## Installation
 
-Just click on this link: https://t.me/addtheme/eH5MSwrcjO16WrxE
+Just click on this link: https://t.me/addtheme/WkMqZc4A2IOoep0V
 
 You could also follow the steps below:
 
@@ -27,8 +27,7 @@ This regenerates `gruvbox.attheme` in the repository root.
 
 ## Credits
 
-* Upstream desktop theme: [indev29/telegram-gruvbox](https://github.com/indev29/telegram-gruvbox)
-* Gruvbox Material palette accents: [sainnhe/gruvbox-material](https://github.com/sainnhe/gruvbox-material)
+Gruvbox palette accents: [morhetz/gruvbox](https://github.com/sainnhe/gruvbox-material)
 
 ## License
 
