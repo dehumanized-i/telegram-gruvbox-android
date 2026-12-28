@@ -27,7 +27,7 @@ This regenerates `gruvbox.attheme` in the repository root.
 
 ## Credits
 
-Gruvbox palette accents: [morhetz/gruvbox](https://github.com/sainnhe/gruvbox-material)
+Gruvbox dark palette: [morhetz/gruvbox](https://github.com/morhetz/gruvbox)
 
 ## License
 
